@@ -72,9 +72,9 @@ $results = $stmt->fetchAll();
 				<tbody>
 					<?php foreach($results as $row): ?>
 					<tr>
-						<td><?=htmlspecialchars($row['hotel_name'])?></td>
-						<td><?=htmlspecialchars($row['price'])?></td>
-						<td><?=htmlspecialchars($row['city_name'])?></td>
+						<td><?=htmlspecialchars($row['hotel_name'] ?? "")?></td>
+						<td><?=htmlspecialchars($row['price']?? "")?></td>
+						<td><?=htmlspecialchars($row['city_name']?? "")?></td>
 					</tr>
 				<?php endforeach ?>
 				</tbody>
